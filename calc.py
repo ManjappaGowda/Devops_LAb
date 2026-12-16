@@ -1,3 +1,12 @@
+
+def add(a, b):
+    return a + b
+
+
+def subtract(a, b):
+    return a - b
+
+
 def divide(a, b):
     if b == 0:
         return "Cannot divide by zero"
@@ -7,4 +16,6 @@ def divide(a, b):
 a = float(input("Enter first num: "))
 b = float(input("Enter second num: "))
 
-print("Result:", divide(a, b))
+print("Addition:", add(a, b))
+print("Subtraction:", subtract(a, b))
+print("Division:", divide(a, b))
